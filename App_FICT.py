@@ -1016,4 +1016,4 @@ with tabs[5]:
 
 
 st.divider()
-st.caption("© FICT — ESPOL | Septiembre 2026")
+st.caption("© FICT — ESPOL | Diciembre 2026")
